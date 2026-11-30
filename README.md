@@ -32,61 +32,61 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-27 by National Bank of North Macedonia — 51 rates. Updated 2026-11-27.</summary>
+<summary>Table as text: published 2026-11-30 by National Bank of North Macedonia — 51 rates. Updated 2026-11-30.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | MKD | buy | 37.114 |
-| AUD | MKD | reference | 37.3005 |
-| AUD | MKD | sell | 37.487 |
-| BRL | MKD | reference | 9.7508 |
-| CAD | MKD | buy | 39.3075 |
-| CAD | MKD | reference | 39.505 |
-| CAD | MKD | sell | 39.7025 |
-| CHF | MKD | buy | 67.0671 |
-| CHF | MKD | reference | 67.4041 |
-| CHF | MKD | sell | 67.7411 |
-| CNY | MKD | reference | 8.4403 |
-| CZK | MKD | reference | 2.523 |
+| AUD | MKD | buy | 37.3602 |
+| AUD | MKD | reference | 37.5479 |
+| AUD | MKD | sell | 37.7356 |
+| BRL | MKD | reference | 10.2405 |
+| CAD | MKD | buy | 39.3302 |
+| CAD | MKD | reference | 39.5278 |
+| CAD | MKD | sell | 39.7254 |
+| CHF | MKD | buy | 67.0378 |
+| CHF | MKD | reference | 67.3747 |
+| CHF | MKD | sell | 67.7116 |
+| CNY | MKD | reference | 8.4616 |
+| CZK | MKD | reference | 2.5249 |
 | DKK | MKD | buy | 8.2136 |
 | DKK | MKD | reference | 8.2549 |
 | DKK | MKD | sell | 8.2962 |
 | EUR | MKD | buy | 61.3865 |
 | EUR | MKD | reference | 61.695 |
 | EUR | MKD | sell | 62.0035 |
-| GBP | MKD | buy | 73.293 |
-| GBP | MKD | reference | 73.6613 |
-| GBP | MKD | sell | 74.0296 |
-| HKD | MKD | reference | 7.1726 |
-| HUF | MKD | reference | 0.1657 |
+| GBP | MKD | buy | 73.5133 |
+| GBP | MKD | reference | 73.8827 |
+| GBP | MKD | sell | 74.2521 |
+| HKD | MKD | reference | 7.1927 |
+| HUF | MKD | reference | 0.1669 |
 | IDR | MKD | reference | 0.0031 |
-| ILS | MKD | reference | 16.8949 |
-| INR | MKD | reference | 0.608 |
-| JPY | MKD | buy | 0.3512 |
-| JPY | MKD | reference | 0.353 |
-| JPY | MKD | sell | 0.3548 |
-| KRW | MKD | reference | 0.0418 |
-| MXN | MKD | reference | 2.8577 |
-| MYR | MKD | reference | 13.6524 |
-| NOK | MKD | buy | 5.7274 |
-| NOK | MKD | reference | 5.7562 |
-| NOK | MKD | sell | 5.785 |
-| NZD | MKD | reference | 30.7967 |
-| PHP | MKD | reference | 0.8822 |
-| PLN | MKD | reference | 13.7595 |
-| RON | MKD | reference | 11.5447 |
-| RSD | MKD | reference | 0.5243 |
-| RUB | MKD | reference | 0.6844 |
-| SEK | MKD | buy | 5.4798 |
-| SEK | MKD | reference | 5.5073 |
-| SEK | MKD | sell | 5.5348 |
-| SGD | MKD | reference | 43.5607 |
-| THB | MKD | reference | 1.6502 |
-| TRY | MKD | reference | 1.1093 |
-| USD | MKD | buy | 55.933 |
-| USD | MKD | reference | 56.2141 |
-| USD | MKD | sell | 56.4952 |
-| ZAR | MKD | reference | 3.2025 |
+| ILS | MKD | reference | 17.0141 |
+| INR | MKD | reference | 0.6054 |
+| JPY | MKD | buy | 0.3511 |
+| JPY | MKD | reference | 0.3529 |
+| JPY | MKD | sell | 0.3547 |
+| KRW | MKD | reference | 0.0422 |
+| MXN | MKD | reference | 2.8857 |
+| MYR | MKD | reference | 13.6584 |
+| NOK | MKD | buy | 5.7451 |
+| NOK | MKD | reference | 5.774 |
+| NOK | MKD | sell | 5.8029 |
+| NZD | MKD | reference | 30.8629 |
+| PHP | MKD | reference | 0.8835 |
+| PLN | MKD | reference | 13.8088 |
+| RON | MKD | reference | 11.5454 |
+| RSD | MKD | reference | 0.5246 |
+| RUB | MKD | reference | 0.6859 |
+| SEK | MKD | buy | 5.4771 |
+| SEK | MKD | reference | 5.5046 |
+| SEK | MKD | sell | 5.5321 |
+| SGD | MKD | reference | 43.6562 |
+| THB | MKD | reference | 1.6595 |
+| TRY | MKD | reference | 1.1087 |
+| USD | MKD | buy | 56.025 |
+| USD | MKD | reference | 56.3065 |
+| USD | MKD | sell | 56.588 |
+| ZAR | MKD | reference | 3.248 |
 
 </details>
 
